@@ -104,3 +104,7 @@ Engineer 補的是 Concise 和 Explanatory 之間的空隙。作者用 Concise �
 - **其他工具的 style 各開子目錄**（例如 `codex/`），Claude Code 的留在最上層的 `output-styles/`。
 
 事實來源：[Output styles](https://code.claude.com/docs/en/output-styles)、[Environment variables](https://code.claude.com/docs/en/env-vars)（哪些模型預設用精簡版 system prompt）。2026-12-12 核對，Claude Code 2.1.346。
+
+## 授權
+
+採用 [MIT License](LICENSE)，可以自由使用、修改與散布，保留著作權與授權聲明即可。
