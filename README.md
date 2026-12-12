@@ -59,7 +59,7 @@ PR #91（更換圖片 CDN 的 origin）排在後面，因為 CI 還沒過。orig
 
 ## 和內建 style 的差別
 
-Engineer 補的是 Concise 和 Explanatory 之間的空隙。作者用 Concise 約兩個月後粗略回顧自己的追問，集中在「為什麼這樣決定」「這個代號指什麼」「這個名詞是什麼」，很少是要求整體寫長一點。Explanatory 的 `Insight` 區塊解釋的是程式碼寫法的選擇，對不到這三種追問。
+Engineer 補的是 Concise 和 Explanatory 之間的空隙。作者用 Concise 約兩個月後粗略回顧自己的追問，集中在「為什麼這樣決定」「這個代號指什麼」「這個名詞是什麼」，很少是要求整體寫長一點。Explanatory 的 `Insight` 區塊會解釋程式碼為什麼這樣寫，但不負責說明代號、名詞，以及寫程式以外的決定。
 
 內建 style 就夠用的情況：
 
@@ -87,7 +87,7 @@ Engineer 補的是 Concise 和 Explanatory 之間的空隙。作者用 Concise �
 
    `~/.claude/output-styles` 已經存在時不要跑這一行，連結會建到那個目錄裡面；改成複製單一檔案：`cp ~/ai-output-style/output-styles/engineer.md ~/.claude/output-styles/`。
 
-3. 依自己的情況改 `engineer.md`。回覆語言（繁體中文台灣用語）、熟的領域（Flutter、.NET、前端）與不熟的領域（K8s／infra、CDN、OIDC／OAuth、手機原生開發、資料庫）寫的都是作者的狀況。
+3. 依自己的情況改 `engineer.md`（用 `cp` 安裝的改 `~/.claude/output-styles/engineer.md`，改 clone 裡的那份不會生效）。回覆語言（繁體中文台灣用語）、熟的領域（Flutter、.NET、前端）與不熟的領域（K8s／infra、CDN、OIDC／OAuth、手機原生開發、資料庫）寫的都是作者的狀況。
 4. 重開 Claude Code，執行 `/output-style engineer`。這個指令需要 v2.1.269 以上，也可以從 `/config` 的 **Output style** 選。
 
 選擇會存進該專案的 `.claude/settings.local.json`。要讓所有專案都預設用它，在 `~/.claude/settings.json` 加上 `"outputStyle": "Engineer"`。這裡的大小寫要和 style 名稱一致，而且專案自己的設定會蓋過這個值。
