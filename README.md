@@ -3,7 +3,7 @@
 讀者：想讓 Claude Code 換一種回覆方式的工程師
 型別：入口
 
-> **In English:** A custom [output style](https://code.claude.com/docs/en/output-styles) for Claude Code, written for engineers who can read code and diffs. Replies lead with the conclusion, explain unfamiliar terms in one sentence, give a reason with every recommendation, and label finished work as verified, waiting on CI, or not verified. The style file is in Traditional Chinese and tells Claude to reply in Traditional Chinese (Taiwan).
+> **In English:** A custom [output style](https://code.claude.com/docs/en/output-styles) for Claude Code, written for engineers who can read code and diffs. Replies lead with the conclusion, explain unfamiliar terms in one sentence, give a reason with every recommendation, and label finished work as verified, waiting on CI, or not verified. The style file is in English and tells Claude to reply in Traditional Chinese (Taiwan); edit that line to get another language.
 
 這個 repo 放的是 Claude Code 的自訂 output style。output style 是一份 Markdown 指令檔，決定 Claude 在整個 session 裡用什麼語氣和格式回覆。收錄的 style 有一份：[`engineer.md`](output-styles/engineer.md)，名稱是 `Engineer`。
 
